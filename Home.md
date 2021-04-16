@@ -19,6 +19,7 @@ A few tips to prepare animation and sequences.
 + b = binary numeric value ex. bHbMbS
 + v[1-6] = mqtt sensor
 + V[1-6] = as v1 with format ex. V2%4.1f
++ s[1-6] = use defined pattern for On/Off MQTT value
 + T = internal DS sensor
 + L = internal lighting sensor
 + i[0-25] = display icon
